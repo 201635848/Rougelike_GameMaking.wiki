@@ -50,4 +50,4 @@
 
 
 ***
-다른 설정들은 [이 곳](https://github.com/201635848/BAP/wiki/%EC%9E%A1%EB%8B%A4%ED%95%9C-%EC%84%A4%EC%A0%95)으로 가시오.
+다른 설정들은 [이 곳](https://github.com/201635848/Rougelike_GameMaking/wiki/%EC%B6%94%EA%B0%80-%EC%84%A4%EC%A0%95)으로 가시오.
